@@ -1,4 +1,4 @@
-@font-face { font-family: "Pinyon Script"; src: url("assets/fonts/pinyon-script-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Kapakana"; src: url("assets/fonts/kapakana-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: swap; }
 @font-face { font-family: "Space Mono"; src: url("assets/fonts/space-mono-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: swap; }
 
 :root {
@@ -36,9 +36,9 @@ a { color: inherit; text-decoration: none; }
 /* the three Portfolios: all sit on the middle baseline; the outer two slide out */
 .title { inset: 0; pointer-events: none; z-index: 1; }
 .w {
-  --gap: .746;                      /* distance between lines, in em */
-  position: absolute; left: 49.4%; top: calc(59.5% - .75em);
-  font: 400 18.85cqw/1 "Pinyon Script", "Snell Roundhand", cursive;
+  --gap: .6;                      /* distance between lines, in em */
+  position: absolute; left: 50.5%; top: calc(57.5% - .587em);
+  font: 400 23.1cqw/1 "Kapakana", "Snell Roundhand", cursive;
   -webkit-text-stroke: .013em currentColor;
   white-space: nowrap; color: var(--blue);
   transform: translateX(-50%);
@@ -52,9 +52,9 @@ a { color: inherit; text-decoration: none; }
 @keyframes out-down { from { translate: 0 0; } to { translate: 0 calc(var(--gap) * 1em); } }
 
 /* 20 / 26 */
-.yr { font: 400 6.7cqw/1 "Space Mono", ui-monospace, monospace; color: var(--pink); z-index: 1; animation: fade-up .8s ease 2.1s both; }
-.yr--a { left: 14.7%; top: 52.9%; translate: 0 -50%; }
-.yr--b { left: 78.8%; top: 55.2%; translate: 0 -50%; }
+.yr { font: 400 5.6cqw/1 "Space Mono", ui-monospace, monospace; color: var(--pink); z-index: 1; animation: fade-up .8s ease 2.1s both; }
+.yr--a { left: 14.6%; top: 50%; translate: 0 -50%; }
+.yr--b { left: 79%; top: 51.8%; translate: 0 -50%; }
 @keyframes fade-up { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
 
 /* polaroid + earrings */
@@ -95,7 +95,7 @@ a { color: inherit; text-decoration: none; }
   .stage { aspect-ratio: 390 / 640; }
   .nav > * { font-size: 3.6cqw; }
   .nav__work { left: 7%; top: 4.2%; } .nav__about { right: 7%; top: 4.2%; } .nav__home { top: 4.7%; width: 9%; }
-  .w { --gap: .86; top: calc(47% - .75em); font-size: 28.4cqw; left: 50%; }
+  .w { --gap: .56; top: calc(46% - .587em); font-size: 36.3cqw; left: 50%; }
   .yr { font-size: 12cqw; }
   .yr--a { left: 7%; top: 14%; } .yr--b { left: auto; right: 7%; top: 75%; }
   .card { left: 25%; top: 26.5%; width: 50%; }
