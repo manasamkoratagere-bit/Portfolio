@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>She Wears Masks — Manasa Koratagere</title>
+  <meta name="description" content="She Wears Masks: an exploration of female friendship, made as a zine and a playable game.">
+  <script>document.documentElement.classList.add("js")</script>
+  <link rel="stylesheet" href="../work.css">
+  <link rel="stylesheet" href="../project.css">
+</head>
+<body>
+  <div class="page">
+    <header class="top">
+      <nav class="nav" aria-label="Main">
+        <a class="nav__home" href="../index.html" aria-label="Home"><img src="../assets/crest.png" alt=""></a>
+        <a class="nav__work" href="../work.html" aria-current="page">WORK</a>
+        <span class="nav__about is-locked" aria-disabled="true" title="Coming soon">ABOUT ME<svg class="nav__lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></svg></span>
+      </nav>
+      <h1 class="hero__title">SHE WEARS<br>MASKS</h1>
+      <p class="hero__sub">AN EXPLORATION OF FEMALE FRIENDSHIP</p>
+      <nav class="cats" aria-label="Project type">
+        <a class="pill" href="../work.html#ux">UX | UI</a>
+        <a class="pill" href="../work.html#research">RESEARCH</a>
+        <a class="pill" href="../work.html#visual">VISUAL</a>
+      </nav>
+      <dl class="meta">
+        <div class="meta__goal"><dt>GOAL</dt><dd>to represent my female friends as a physical gift as well as a tangible experience (zine + game)</dd></div>
+        <div class="meta__role"><dt>ROLE</dt><dd>graphic designer, illustrator, ux + product designer</dd></div>
+      </dl>
+    </header>
+
+    <main class="proj">
+      <section class="prose" data-reveal>
+        <p>I have always been surrounded by the purest and most incredible <b>female friendships</b>, and I really wanted to honor them with a design to <b>immortalize</b> it</p>
+        <p>I had actually made a zine about this immortalizing my friends as Guardians and the Goddess as the Self/Me. I had a lot of fun doing this!</p>
+      </section>
+
+      <figure class="embed embed--behance" data-reveal>
+        <iframe src="https://www.behance.net/embed/project/257362769?ilo0=1" title="She Wears Masks zine on Behance" loading="lazy" allowfullscreen allow="clipboard-write" frameborder="0"></iframe>
+        <figcaption><a class="textlink" href="https://www.behance.net/gallery/257362769" target="_blank" rel="noopener noreferrer">VIEW THE ZINE ON BEHANCE ↗</a></figcaption>
+      </figure>
+
+      <section class="prose" data-reveal>
+        <p>What if I could make this into a tangible experience? Perhaps a game?</p>
+        <p>I wanted to include a nod to the heritage I was raised with: South Indian (specifically Kannada), with riddles coming from my Kannada family.</p>
+      </section>
+
+      <!-- WORKFLOW -->
+      <section class="split" aria-labelledby="wf-h" data-reveal>
+        <div class="split__txt">
+          <h2 class="tag" id="wf-h">WORKFLOW</h2>
+          <p class="pinkcopy">i had been very adamant that the visuals and the story had to come from me. the rest, i had asked claude to help me with.</p>
+        </div>
+        <img class="split__mask" src="../assets/mask-orchid.png" alt="" width="454" height="362">
+      </section>
+
+      <section class="flow" data-reveal aria-label="Workflow diagram">
+        <h3 class="flow__title">Workflow</h3>
+        <ol class="flow__grid">
+          <li class="node n1"><b>Visual Design</b><span>(Illustrations + Logo + Color Palette)</span><i class="tool">Procreate</i></li>
+          <li class="node n2"><b>Storyboarding</b><span>(Storyboard + Story + Dialogue)</span><i class="tool tool--r">Google Docs + Miro</i></li>
+          <li class="node n3"><b>Twine</b><span>(Arrangement of Story)</span><i class="tool tool--l">Claude</i></li>
+          <li class="node n4"><b>Github</b><span>(Arranged the website here)</span></li>
+          <li class="bracket" aria-hidden="true"></li>
+          <li class="flow__note">It was interesting how easy it was to manage Claude to craft this game!</li>
+        </ol>
+      </section>
+
+      <section class="prose" data-reveal>
+        <p>I used Miro to plan out the story. Then, I delved into Google Docs with the script.</p>
+      </section>
+      <figure class="shot" data-reveal>
+        <img src="../assets/she-wears-masks/miro.png" alt="Miro board: storyboard frames for each screen of the game, with sticky notes for the dialogue and interactions" loading="lazy">
+      </figure>
+
+      <section class="prose" data-reveal>
+        <p>I set up my color palette and started evolving the illustrations.</p>
+      </section>
+      <section class="style" data-reveal>
+        <ul class="palette" aria-label="Color palette">
+          <li style="--c:#461E38"><span>461E38</span></li>
+          <li style="--c:#C26096"><span>C26096</span></li>
+          <li style="--c:#9F9EC1"><span>9F9EC1</span></li>
+          <li style="--c:#F6D07C" class="light"><span>F6D07C</span></li>
+        </ul>
+        <div class="type">
+          <p>I was debating between Poppins and EB Garamond. I went with Eb Garamond since it looked timeless.</p>
+          <div class="dialog" aria-label="Example of the in-game dialogue box">
+            <span class="dialog__name">Kiriya</span>
+            <p>It has been three weeks since the land has run dry.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- GAME -->
+      <section class="prose" data-reveal>
+        <p>Play the game here!</p>
+      </section>
+      <div class="embed embed--game" id="game" data-reveal>
+        <iframe id="gameframe" src="https://manasamkoratagere-bit.github.io/She-Wears-Masks/" title="She Wears Masks, the game" loading="lazy" allow="camera; microphone; autoplay; fullscreen" allowfullscreen frameborder="0"></iframe>
+        <div class="embed__actions">
+          <button class="textlink" type="button" id="fs">OPEN IN FULLSCREEN ⤢</button>
+          <a class="textlink" href="https://manasamkoratagere-bit.github.io/She-Wears-Masks/" target="_blank" rel="noopener noreferrer">OPEN IN A NEW TAB ↗</a>
+        </div>
+        <p class="embed__hint">The game uses your webcam for a short eye-tracking ritual. Nothing is recorded, and there is a no-camera option.</p>
+      </div>
+
+      <!-- REFLECTION -->
+      <section class="split" aria-labelledby="rf-h" data-reveal>
+        <div class="split__txt">
+          <h2 class="tag" id="rf-h">REFLECTION</h2>
+          <p class="pinkcopy">many things went right, but there were some things that went wrong as well.</p>
+        </div>
+        <img class="split__mask" src="../assets/mask-orchid.png" alt="" width="454" height="362">
+      </section>
+
+      <section class="prose" data-reveal>
+        <p>I loved crafting the scenes. It felt very touching and personal to figure it out.</p>
+      </section>
+
+      <div class="scenes">
+        <figure data-reveal><img src="../assets/she-wears-masks/scene-ritual.jpg" alt="Scene: a Guardian in a framed, ornate border, standing in a dry forest" loading="lazy"></figure>
+        <figure data-reveal><img src="../assets/she-wears-masks/scene-drought.jpg" alt="Scene: a masked figure standing in a dry forest with a shadow stretching across the ground" loading="lazy"></figure>
+        <figure data-reveal><img src="../assets/she-wears-masks/scene-sky.jpg" alt="Scene: a ram-masked Guardian resting among clouds" loading="lazy"></figure>
+        <figure data-reveal><img src="../assets/she-wears-masks/scene-jungle.jpg" alt="Scene: a masked figure holding a spear in a green forest, with monkeys in the trees" loading="lazy"></figure>
+        <figure class="wide" data-reveal><img src="../assets/she-wears-masks/scene-guardian.jpg" alt="Scene: the Goddess, many-armed and adorned with the Guardians' masks, among clouds with a ray of light" loading="lazy"></figure>
+        <figure class="wide" data-reveal><img src="../assets/she-wears-masks/scene-island.jpg" alt="Scene: an island seen from above, ringed by clouds with the Guardians seated around it" loading="lazy"></figure>
+      </div>
+
+      <section class="prose" data-reveal>
+        <p>Twine was incredibly useful in storing code and sticking it into the storyboard I devised!</p>
+      </section>
+      <figure class="shot shot--dark" data-reveal>
+        <img src="../assets/she-wears-masks/twine.png" alt="Twine story map: passages for each scene and each Guardian, from StoryInit to The End" loading="lazy">
+      </figure>
+
+      <section class="rw" aria-label="What went right and what went wrong" data-reveal>
+        <div class="rw__col">
+          <h2>What Went Right!</h2>
+          <p>For the ‘praying’, MediaPipe in the browser: nothing recorded, and a no-camera option</p>
+          <p>Accessibility in the sense of Reading tools, five languages, forgiving answers</p>
+          <p>Although it would’ve been touching if someone had voiced all the languages, AI voiced 350 clips, a voice for each character</p>
+        </div>
+        <div class="rw__col">
+          <h2>What Went Wrong!</h2>
+          <p>Initially, I wanted the clouds to hover a bit but they started flickering, so I cut the motion</p>
+          <p>Kannada sounded like it had some kind of accent; it needed its own model</p>
+          <p>Github was laggy with a 100-file limit dropped voices; old cached pages hid updates</p>
+        </div>
+      </section>
+
+      <nav class="next" aria-label="More work"><a class="textlink" href="../work.html#all">← BACK TO ALL PROJECTS</a></nav>
+    </main>
+
+    <footer class="bar bar--page" aria-label="Find me elsewhere">
+      <div class="bar__in">
+        <a class="ico ico--li" href="https://www.linkedin.com/in/manasakoratagere/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 11v6M8 7.6v.1M12 17v-6m0 2.2a2.7 2.7 0 0 1 5.4 0V17"/></svg>
+        </a>
+        <a class="ico ico--gh" href="https://github.com/manasamkoratagere-bit" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+        </a>
+        <a class="ico ico--em" href="mailto:manasamkoratagere@gmail.com" aria-label="Email" title="Email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.8 7 8.2 6.2L20.2 7"/></svg>
+        </a>
+        <a class="ico ico--cv" href="../resume.pdf" target="_blank" rel="noopener" aria-label="Resume (PDF)" title="Resume">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8.5L19 7.5V20a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1Z"/><path d="M14 3v5h5M8.5 12.5h7M8.5 15.5h7M8.5 18.2h4"/></svg>
+        </a>
+      </div>
+    </footer>
+  </div>
+  <script src="../project.js"></script>
+</body>
+</html>
