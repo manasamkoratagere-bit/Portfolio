@@ -1,6 +1,6 @@
 (() => {
   const items = document.querySelectorAll("[data-reveal]");
-  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const reduce = (matchMedia("(prefers-reduced-motion: reduce)").matches || document.documentElement.classList.contains("a11y-reduce"));
   if (!reduce && "IntersectionObserver" in window) {
     const io = new IntersectionObserver((es) => es.forEach((e) => {
       if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }

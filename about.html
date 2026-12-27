@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About me — Manasa Koratagere</title>
+  <meta name="description" content="Manasa Koratagere: architecture, computer science and UX research. Education, skills, certifications and things I love doing.">
+  <script>document.documentElement.classList.add("js")</script>
+  <link rel="stylesheet" href="work.css">
+  <link rel="stylesheet" href="about.css">
+  <link rel="stylesheet" href="a11y.css">
+  <script src="a11y.js"></script>
+</head>
+<body class="about">
+  <div class="page">
+    <header class="top">
+      <nav class="nav" aria-label="Main">
+        <a class="nav__home" href="index.html" aria-label="Home"><img src="assets/crest.png" alt=""></a>
+        <a class="nav__work" href="work.html">WORK</a>
+        <a class="nav__about" href="about.html" aria-current="page">ABOUT ME</a>
+      </nav>
+    </header>
+
+    <main class="ab">
+<div class="top2">
+      <!-- three polaroids; the middle one cross-fades through photos -->
+      <section class="hero" aria-label="Photo of Manasa">
+        <figure class="pol pol--c" data-reveal>
+          <div class="slides" id="slides" tabindex="0" aria-label="Photos of Manasa, changing every few seconds. Press Enter for the next one.">
+            <img class="slide is-active" src="assets/about/night-1.jpg" alt="Manasa smiling at the camera on a city street at night, a taxi behind her" style="--op:60% 50%">
+            <img class="slide" src="assets/about/night-2.jpg" alt="Manasa with her hair blowing, smiling at the camera on a city street at night" style="--op:52% 50%">
+            <img class="slide" src="assets/about/night-3.jpg" alt="Manasa posing with her hands in her hair on a night street" style="--op:55% 50%">
+          </div>
+        </figure>
+      </section>
+      <div class="top2__r">
+        <h1 class="hello" id="hello" data-reveal>Hey!</h1>
+      <p class="lead" data-reveal>I’m <b>Manasa <i>(Maa-nuh-sa)</i></b> and I’ve really, been doing everything :)</p>
+      <!-- the four things I do -->
+      <section class="tri" aria-label="What I do" data-reveal>
+        <svg class="tri__svg" viewBox="700 340 200 190" aria-hidden="true">
+          <polygon class="tri__p" data-k="cs"   points="707,363 766,363 737,419"/>
+          <polygon class="tri__p" data-k="ux"   points="835,363 893,363 864,419"/>
+          <polygon class="tri__p" data-k="arch" points="770,467 829,467 800,524"/>
+          <polygon class="tri__c" points="802,348 866,451 738,451"/>
+          <polygon class="tri__star" points="802.0,390.0 806.2,410.8 827.0,415.0 806.2,419.2 802.0,440.0 797.8,419.2 777.0,415.0 797.8,410.8"/>
+        </svg>
+        <h2 class="tri__l tri__l--cs" data-k="cs" tabindex="0">COMPUTER SCIENCE</h2>
+        <p class="tri__d tri__d--cs" data-k="cs">Spatial computing, digital environments and translating physical systems into digital experiences</p>
+        <p class="tri__d tri__d--ux" data-k="ux">Mental models, front end development and designing intuitive interactions within technical constraints</p>
+        <h2 class="tri__l tri__l--arch" data-k="arch" tabindex="0">ARCHITECTURE</h2>
+        <h2 class="tri__l tri__l--ux" data-k="ux" tabindex="0">UX RESEARCH + DESIGNING</h2>
+        <p class="tri__d tri__d--arch" data-k="arch">Immersive experiences, human centered environments, and designing for accessibility and usability</p>
+      </section>
+      </div>
+      </div>
+
+      <nav class="jump" aria-label="Jump to a section" data-reveal>
+        <a href="#teams">Teams</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#now">Right now</a><a href="#drishti">Drishti gombe</a><a href="#loves">Loves</a><a href="#contact">Contact</a>
+      </nav>
+
+      <!-- team photos -->
+      <section class="sec team" id="teams" aria-labelledby="team-h">
+        <h2 class="sec__h" id="team-h" data-reveal><svg class="ast" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5l2.1 8.4 8.4 2.1-8.4 2.1L12 22.5l-2.1-8.4L1.5 12l8.4-2.1z"/></svg><span class="sec__n">01</span>TEAMS I’VE MADE THINGS WITH</h2>
+        <div class="team__wrap" data-reveal>
+          <ul class="team__track" id="team" tabindex="0" aria-label="Team photos. Scroll sideways or use the arrows.">
+          <li class="team__item"><img src="assets/about/team-board.jpg" alt="Manasa and classmates gathered around the board game she designed in architecture, laid out on the floor of a hall" width="373" height="497"><span class="cap">ARCHITECTURE BOARD GAME</span></li>
+          <li class="team__item"><img src="assets/about/team-usability.jpg" alt="The website usability team in front of our affinity map"><a href="projects/website-usability-testing.html">WEBSITE USABILITY TESTING <i aria-hidden="true">↗</i></a></li>
+          <li class="team__item"><img src="assets/about/team-kids.jpg" alt="Manasa and teammates in a workshop room"><a href="projects/kids-team.html">KIDS TEAM <i aria-hidden="true">↗</i></a></li>
+          <li class="team__item"><img src="assets/about/team-library.jpg" alt="Manasa and teammates taking a selfie at a library table with pizza"><a href="projects/website-usability-testing.html">WEBSITE USABILITY TESTING <i aria-hidden="true">↗</i></a></li>
+          <li class="team__item"><img src="assets/about/team-trio.jpg" alt="Three people posing in front of a wall of sticky notes"><a href="projects/website-usability-testing.html">WEBSITE USABILITY TESTING <i aria-hidden="true">↗</i></a></li>
+          <li class="team__item"><img src="assets/about/team-kannada.jpg" alt="The Kannada Koota team holding painted cutouts"><a href="projects/kannada-koota.html">KANNADA KOOTA <i aria-hidden="true">↗</i></a></li>
+          <li class="team__item"><img src="assets/about/team-sketch.jpg" alt="Manasa and a friend holding up a sketch in front of a projected screen" width="373" height="497"><span class="cap">SKETCHING SESSION</span></li>
+          </ul>
+          <div class="team__ctl">
+            <button class="team__btn" type="button" data-dir="-1" aria-label="Previous photo">←</button>
+            <div class="team__dots" aria-hidden="true"></div>
+            <button class="team__btn" type="button" data-dir="1" aria-label="Next photo">→</button>
+          </div>
+        </div>
+      </section>
+
+      <hr class="rule">
+
+      <!-- education, as a constellation -->
+      <section class="sec edu" id="education" aria-labelledby="edu-h">
+        <h2 class="sec__h" id="edu-h" data-reveal><svg class="ast" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5l2.1 8.4 8.4 2.1-8.4 2.1L12 22.5l-2.1-8.4L1.5 12l8.4-2.1z"/></svg><span class="sec__n">02</span>EDUCATION CONSTELLATION</h2>
+        <p class="edu__note" data-reveal>Six schools, joined in the order I went, drawn as <b>Tula</b> (Libra), the scales. Born under <b>Swati nakshatra</b>, <b>Tula rashi</b>, and <b>Aries</b> in the west.</p>
+        <div class="sky" id="sky" data-reveal>
+          <svg class="sky__lines" aria-hidden="true"></svg>
+          <ul class="sky__signs" aria-label="Born under">
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5l2.1 8.4 8.4 2.1-8.4 2.1L12 22.5l-2.1-8.4L1.5 12l8.4-2.1z"/></svg>Swati<span>nakshatra</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true" class="glyph"><path d="M3 20h18M3 15h5a4.5 4.5 0 1 1 8 0h5"/></svg>Tula<span>rashi</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true" class="glyph"><path d="M12 21V9M12 9C12 3 4.5 3 4.5 8.5M12 9c0-6 7.5-6 7.5-.5"/></svg>Aries<span>western</span></li>
+          </ul>
+          <div class="swati" aria-label="Swati, the star Arcturus"><span class="star__dot" aria-hidden="true"></span><span class="swati__t">Swati</span></div>
+          <ol class="sky__stars">
+        <li class="star" style="--x:66;--y:74;--mx:24;--my:15" data-d="b" data-md="r">
+          <span class="star__dot" aria-hidden="true"></span>
+          <div class="star__lab"><span class="star__city">Minneapolis</span><span class="star__yr">2006-2008</span><b>ABC INTERNATIONAL MONTESORRI</b><span class="star__sub">KG-2ND</span></div>
+        </li>
+        <li class="star" style="--x:88;--y:44;--mx:72;--my:28" data-d="b" data-md="l">
+          <span class="star__dot" aria-hidden="true"></span>
+          <div class="star__lab"><span class="star__yr">2008-2014</span><b>RED OAK ELEMENTARY PUBLIC SCHOOL</b><span class="star__sub">3RD-5TH STD</span></div>
+        </li>
+        <li class="star" style="--x:52;--y:15;--mx:24;--my:41" data-d="r" data-md="r">
+          <span class="star__dot" aria-hidden="true"></span>
+          <div class="star__lab"><span class="star__city">Bengaluru</span><span class="star__yr">2014-2019</span><b>ALPINE PUBLIC SCHOOL</b><span class="star__sub">6TH - 10TH STD</span></div>
+        </li>
+        <li class="star" style="--x:16;--y:36;--mx:72;--my:54" data-d="t" data-md="l">
+          <span class="star__dot" aria-hidden="true"></span>
+          <div class="star__lab"><span class="star__yr">2019-2021</span><b>SKCH PRE UNIVERSITY COLLEGE</b><span class="star__sub">PCMC <i>(Physics, Chemistry, Mathematics, Computer Science)</i></span></div>
+        </li>
+        <li class="star" style="--x:30;--y:66;--mx:24;--my:68" data-d="r" data-md="r">
+          <span class="star__dot" aria-hidden="true"></span>
+          <div class="star__lab"><span class="star__yr">2021-2026</span><b>PES UNIVERSITY</b><span class="star__sub">B.ARCH</span></div>
+        </li>
+        <li class="star" style="--x:12;--y:88;--mx:72;--my:83" data-d="r" data-md="l">
+          <span class="star__dot" aria-hidden="true"></span>
+          <div class="star__lab"><span class="star__yr">2026-2028 · CURRENTLY</span><b>UNIVERSITY OF MARYLAND (UMD)</b><span class="star__sub">MASTERS IN HUMAN COMPUTER INTERACTION</span></div>
+        </li>
+          </ol>
+        </div>
+      </section>
+
+      <hr class="rule">
+
+      <!-- software skills + certifications -->
+      <section class="sec skl" id="skills" aria-labelledby="skl-h">
+        <h2 class="sec__h" id="skl-h" data-reveal><svg class="ast" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5l2.1 8.4 8.4 2.1-8.4 2.1L12 22.5l-2.1-8.4L1.5 12l8.4-2.1z"/></svg><span class="sec__n">03</span>SOFTWARE SKILLS</h2>
+        <div class="sk" data-reveal>
+          <div class="sk__c"><h3>Drafting</h3><ul><li>AutoCAD</li><li>Revit</li></ul></div>
+          <div class="sk__c"><h3>3D Modelling</h3><ul><li>Sketchup</li><li>Blender</li></ul></div>
+          <div class="sk__c"><h3>Arrangement</h3><ul><li>Adobe Creative Suite</li><li>Figma, Miro</li><li>Whimsical</li><li>Canva</li></ul></div>
+          <div class="sk__c"><h3>Render</h3><ul><li>D5</li><li>Lumion</li><li>Enscape</li></ul></div>
+          <div class="sk__c"><h3>Illustration</h3><ul><li>Procreate</li><li>Clip Studio Paint</li></ul></div>
+          <div class="sk__c"><h3>Languages</h3><ul><li>HTML</li><li>C, C++</li><li>Python (with AI)</li></ul></div>
+        </div>
+        <p class="small" data-reveal>I am currently a <b>beginner</b> at Blender, Illustrator and Python (without AI). I was taught HTML, C,C++, QBASIC, and Python using AI from high school and university respectively. I have a certification in <b>BIM</b> where Revit is used, but I prefer SketchUp as a 3D modelling software forever.</p>
+
+        <h3 class="cert__h" data-reveal>Certifications</h3>
+        <div class="cert" data-reveal>
+          <p><b>KALE: THE ARTS AND CRAFTS OF BANAVASI</b><span>COA Heritage Awards: Zonal Award</span></p>
+          <p><b>BUILDING INFORMATION AND MODELLING CERTIFICATION (REVIT, AUTOCAD)</b><span>Issued by Emerge Design Studio</span></p>
+          <p><b>JUNIOR FINE ARTS CERTIFICATION</b><span>Distinction</span></p>
+        </div>
+        <p class="small" data-reveal>I participated in many, many activities. As a student, I had attended and won many drawing competitions. Soon, I received a Distinction place in the Junior Fine Arts Certification. Soon after, I was briefly taught Fine Arts at the Gokhale Institute of Arts. Architectural competitions like ANDC, the Drawing Board and even previous COA Heritage Award entries were quite common places of learning for me, so a competitive field is not uncommon to me.</p>
+      </section>
+
+      <section class="sec now" id="now" aria-labelledby="now-h">
+        <h2 class="sec__h" id="now-h" data-reveal><svg class="ast" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5l2.1 8.4 8.4 2.1-8.4 2.1L12 22.5l-2.1-8.4L1.5 12l8.4-2.1z"/></svg><span class="sec__n">04</span>RIGHT NOW</h2>
+        <div class="now__card" data-reveal>
+          <p class="now__k">Currently exploring</p>
+          <p class="now__big">How <span>AI</span> sits in <span>devotional spaces</span>.</p>
+          <p class="now__t">I’m curious about what happens when technology meets prayer, ritual and tradition, and I’m really enjoying making projects around it.</p>
+        </div>
+      </section>
+
+      <section class="sec dg" id="drishti" aria-labelledby="dg-h">
+        <h2 class="sec__h" id="dg-h" data-reveal><svg class="ast" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5l2.1 8.4 8.4 2.1-8.4 2.1L12 22.5l-2.1-8.4L1.5 12l8.4-2.1z"/></svg><span class="sec__n">05</span>WHY THE DRISHTI GOMBE?</h2>
+        <div class="dg__grid" data-reveal>
+          <div class="dg__art" aria-hidden="true"><img src="assets/ds-crest.png" alt=""></div>
+          <div class="dg__txt">
+            <p><b>Drishti gombe</b> <span lang="kn">(ದೃಷ್ಟಿ ಗೊಂಬೆ)</span> is a fierce-faced guardian figure placed to ward off the evil eye, or <i>drishti</i>. In Karnataka, and across much of South India, you will see one standing in front of houses and at the edge of fields.</p>
+            <p>As a Kannadiga, it feels like home. We place it so that no one steals from, or sends bad energy toward, the things we have worked hard for: a new house, a field, a year of effort.</p>
+            <p>I keep one at the front door of this portfolio for the same reason. Everything inside took real work, and I would like it to be met with kindness.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="love" aria-labelledby="love-h">
+        <h2 class="love__h" id="love-h" data-reveal>Things I <b>love doing</b> (so far)</h2>
+        <ul class="love__l" data-reveal>
+          <li><svg class="ast" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5l2.1 8.4 8.4 2.1-8.4 2.1L12 22.5l-2.1-8.4L1.5 12l8.4-2.1z"/></svg>designing video games</li>
+          <li><svg class="ast" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5l2.1 8.4 8.4 2.1-8.4 2.1L12 22.5l-2.1-8.4L1.5 12l8.4-2.1z"/></svg>affinity mapping</li>
+          <li><svg class="ast" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5l2.1 8.4 8.4 2.1-8.4 2.1L12 22.5l-2.1-8.4L1.5 12l8.4-2.1z"/></svg>ux research</li>
+          <li><svg class="ast" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5l2.1 8.4 8.4 2.1-8.4 2.1L12 22.5l-2.1-8.4L1.5 12l8.4-2.1z"/></svg>usability testing</li>
+          <li><svg class="ast" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5l2.1 8.4 8.4 2.1-8.4 2.1L12 22.5l-2.1-8.4L1.5 12l8.4-2.1z"/></svg>vibe coding</li>
+        </ul>
+      </section>
+
+      <section class="sec loves" id="loves" aria-labelledby="loves-h">
+        <h2 class="sec__h" id="loves-h" data-reveal><svg class="ast" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5l2.1 8.4 8.4 2.1-8.4 2.1L12 22.5l-2.1-8.4L1.5 12l8.4-2.1z"/></svg><span class="sec__n">06</span>AND OUTSIDE OF WORK</h2>
+        <div class="orbit" id="orbit" data-reveal role="img" aria-label="Manasa, with the things she loves orbiting around her like the rings of Saturn: eyeliner, sketching, art and museums, Zelda, space and filter coffee, and on a second ring UX design, architecture, religious history, theology, perfumes, home decor, fall shopping, festivals and friends">
+          <div class="orbit__glow" aria-hidden="true"></div>
+          <svg class="orbit__ring orbit__ring--back" viewBox="0 0 1000 640" preserveAspectRatio="none" aria-hidden="true"><g transform="rotate(-8 500 400)"><clipPath id="cb"><rect x="0" y="0" width="1000" height="400"/></clipPath><ellipse cx="500" cy="400" rx="440" ry="110" clip-path="url(#cb)"/><ellipse class="r2" cx="500" cy="400" rx="470" ry="126" clip-path="url(#cb)"/></g><g transform="rotate(32 500 335)"><clipPath id="cb2"><rect x="-200" y="-300" width="1400" height="635"/></clipPath><ellipse class="b1" cx="500" cy="335" rx="400" ry="92" clip-path="url(#cb2)"/><ellipse class="b2" cx="500" cy="335" rx="425" ry="108" clip-path="url(#cb2)"/></g></svg>
+          <img class="orbit__me" src="assets/about/me-art.png" alt="Manasa's illustrated self-portrait: long dark hair, gold glasses, a blue halo and pink swirls" width="900" height="1280">
+          <svg class="orbit__ring orbit__ring--front" viewBox="0 0 1000 640" preserveAspectRatio="none" aria-hidden="true"><g transform="rotate(-8 500 400)"><clipPath id="cf"><rect x="0" y="400" width="1000" height="300"/></clipPath><ellipse cx="500" cy="400" rx="440" ry="110" clip-path="url(#cf)"/><ellipse class="r2" cx="500" cy="400" rx="470" ry="126" clip-path="url(#cf)"/></g><g transform="rotate(32 500 335)"><clipPath id="cf2"><rect x="-200" y="335" width="1400" height="700"/></clipPath><ellipse class="b1" cx="500" cy="335" rx="400" ry="92" clip-path="url(#cf2)"/><ellipse class="b2" cx="500" cy="335" rx="425" ry="108" clip-path="url(#cf2)"/></g></svg>
+          <ul class="orbit__items" aria-hidden="true"><li class="orb" data-r="a" data-i="0"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12.5C5 7.5 9.500 6 14 7.300c3 .9 5.300 3 7.500 5.700"/><path d="M2 12.500c4 4 11 5 16.500 1.500"/><circle cx="12" cy="12.500" r="2.600"/><path d="M19.500 9.500l2.500-2.800"/></svg><span>Eyeliner</span></li><li class="orb" data-r="a" data-i="1"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-4L16.500 4.500a2.100 2.100 0 0 1 3 3L8 19z"/><path d="M14.500 6.500l3 3"/></svg><span>Sketching</span></li><li class="orb" data-r="a" data-i="2"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c1.400 0 2-1 1.600-2.200-.5-1.300.4-2.800 1.900-2.800H18a3 3 0 0 0 3-3C21 6.500 17 3 12 3z"/><circle cx="7.500" cy="11.500" r="1"/><circle cx="10" cy="7.500" r="1"/><circle cx="14.500" cy="7.500" r="1"/></svg><span>Art & museums</span></li><li class="orb" data-r="a" data-i="3"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8h10a4 4 0 0 1 4 4.300l-.6 4a2.200 2.200 0 0 1-3.800 1.200L15 16H9l-1.600 1.500a2.200 2.200 0 0 1-3.800-1.200L3 12.300A4 4 0 0 1 7 8z"/><path d="M8 10.500v3M6.500 12h3"/><circle cx="15.500" cy="11" r=".6"/><circle cx="17.500" cy="13" r=".6"/></svg><span>Zelda</span></li><li class="orb" data-r="a" data-i="4"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.800"/><ellipse cx="12" cy="12" rx="10" ry="3.300" transform="rotate(-20 12 12)"/></svg><span>Space</span></li><li class="orb" data-r="a" data-i="5"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9h11v5a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5z"/><path d="M16 10h1.500a2.500 2.500 0 0 1 0 5H16"/><path d="M8 3v3M11.500 3v3"/></svg><span>Filter coffee</span></li><li class="orb orb--b" data-r="b" data-i="0"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4.500" width="18" height="14" rx="2"/><path d="M3 8.500h18"/><path d="M11 11.500l5.500 2.200-2.300.9-.9 2.300z"/></svg><span>UX design</span></li><li class="orb orb--b" data-r="b" data-i="1"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V10.500L12 5l7 5.500V21"/><path d="M9.500 21v-6h5v6M9.500 11.500h.01M14.500 11.500h.01"/></svg><span>Architecture</span></li><li class="orb orb--b" data-r="b" data-i="2"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9.500L12 4l9 5.500H3z"/><path d="M6 11.500v7M10 11.500v7M14 11.500v7M18 11.500v7M3 21h18"/></svg><span>Religious history</span></li><li class="orb orb--b" data-r="b" data-i="3"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.500C10 5 7 4.500 4 5v13c3-.5 6 0 8 1.500 2-1.500 5-2 8-1.500V5c-3-.5-6 0-8 1.500z"/><path d="M12 6.500v13"/></svg><span>Theology</span></li><li class="orb orb--b" data-r="b" data-i="4"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.500 3h5v3h-5z"/><path d="M7.500 9.500a1 1 0 0 1 1-1h7a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1h-7a1 1 0 0 1-1-1z"/><path d="M10.500 6v2.500M13.500 6v2.500M10.500 14h3"/></svg><span>Perfumes</span></li><li class="orb orb--b" data-r="b" data-i="5"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3h8l3 8H5z"/><path d="M12 11v8M8 21h8"/></svg><span>Home decor</span></li><li class="orb orb--b" data-r="b" data-i="6"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4C10 4 4 9 4 15c0 3 2 5 5 5 6 0 11-6 11-16z"/><path d="M4 21c3-6 7-9 12-11"/></svg><span>Fall shopping</span></li><li class="orb orb--b" data-r="b" data-i="7"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="1.600"/><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.600 5.600l2.800 2.800M15.600 15.600l2.800 2.800M18.400 5.600l-2.800 2.800M8.400 15.600l-2.800 2.800"/></svg><span>Festivals</span></li><li class="orb orb--b" data-r="b" data-i="8"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.500-9-9a5 5 0 0 1 9-3 5 5 0 0 1 9 3c-2 4.500-9 9-9 9z"/></svg><span>Friends</span></li></ul>
+        </div>
+        <ul class="lv__grid" data-reveal>
+          <li class="lv lv--makeup"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12.5C5 7.5 9.500 6 14 7.300c3 .9 5.300 3 7.500 5.700"/><path d="M2 12.500c4 4 11 5 16.500 1.500"/><circle cx="12" cy="12.500" r="2.600"/><path d="M19.500 9.500l2.500-2.800"/></svg><h3>Makeup</h3><p>I love makeup, and my favourite part of it is eyeliner.</p></li>
+          <li class="lv lv--sketch"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-4L16.500 4.500a2.100 2.100 0 0 1 3 3L8 19z"/><path d="M14.500 6.500l3 3"/></svg><h3>Sketching</h3><p>I love sketching, especially people.</p></li>
+          <li class="lv lv--art"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c1.400 0 2-1 1.600-2.200-.5-1.300.4-2.800 1.900-2.800H18a3 3 0 0 0 3-3C21 6.500 17 3 12 3z"/><circle cx="7.500" cy="11.500" r="1"/><circle cx="10" cy="7.500" r="1"/><circle cx="14.500" cy="7.500" r="1"/></svg><h3>Art & museums</h3><p>I love art and going to museums. I’m one of those people who can cry at paintings.</p></li>
+          <li class="lv lv--game"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8h10a4 4 0 0 1 4 4.300l-.6 4a2.200 2.200 0 0 1-3.800 1.200L15 16H9l-1.600 1.500a2.200 2.200 0 0 1-3.800-1.200L3 12.300A4 4 0 0 1 7 8z"/><path d="M8 10.500v3M6.500 12h3"/><circle cx="15.500" cy="11" r=".6"/><circle cx="17.500" cy="13" r=".6"/></svg><h3>Video games</h3><p>I love video games, specifically the Legend of Zelda games.</p></li>
+          <li class="lv lv--coffee"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9h11v5a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5z"/><path d="M16 10h1.500a2.500 2.500 0 0 1 0 5H16"/><path d="M8 3v3M11.500 3v3"/></svg><h3>Filter coffee</h3><p>Filter coffee, always. I’m not a tea person.</p></li>
+          <li class="lv lv--space"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.800"/><ellipse cx="12" cy="12" rx="10" ry="3.300" transform="rotate(-20 12 12)"/></svg><h3>Space</h3><p>I love the concept of space. It may not seem like it, but it’s a very fun aesthetic. I think people should explore space not only through science, but through design, finding different ways to express outer space.</p></li>
+        </ul>
+        <h3 class="lv__more" data-reveal>Also on my mind</h3>
+        <ul class="lv__chips" data-reveal><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4.500" width="18" height="14" rx="2"/><path d="M3 8.500h18"/><path d="M11 11.500l5.500 2.200-2.300.9-.9 2.300z"/></svg><b>UX design</b></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V10.500L12 5l7 5.500V21"/><path d="M9.500 21v-6h5v6M9.500 11.500h.01M14.500 11.500h.01"/></svg><b>Architecture</b></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9.500L12 4l9 5.500H3z"/><path d="M6 11.500v7M10 11.500v7M14 11.500v7M18 11.500v7M3 21h18"/></svg><b>Religious history</b></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.500C10 5 7 4.500 4 5v13c3-.5 6 0 8 1.500 2-1.500 5-2 8-1.500V5c-3-.5-6 0-8 1.500z"/><path d="M12 6.500v13"/></svg><b>Theology</b></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.500 3h5v3h-5z"/><path d="M7.500 9.500a1 1 0 0 1 1-1h7a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1h-7a1 1 0 0 1-1-1z"/><path d="M10.500 6v2.500M13.500 6v2.500M10.500 14h3"/></svg><b>Perfumes</b></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3h8l3 8H5z"/><path d="M12 11v8M8 21h8"/></svg><b>Home decor</b></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4C10 4 4 9 4 15c0 3 2 5 5 5 6 0 11-6 11-16z"/><path d="M4 21c3-6 7-9 12-11"/></svg><b>Fall shopping</b><span>I especially love shopping for fall.</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="1.600"/><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.600 5.600l2.800 2.800M15.600 15.600l2.800 2.800M18.400 5.600l-2.800 2.800M8.400 15.600l-2.800 2.800"/></svg><b>Festivals</b><span>Celebrating them is the best part.</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.500-9-9a5 5 0 0 1 9-3 5 5 0 0 1 9 3c-2 4.500-9 9-9 9z"/></svg><b>Friends</b><span>I love my friends.</span></li></ul>
+      </section>
+
+      <section class="sec contact" id="contact" aria-labelledby="contact-h">
+        <h2 class="sec__h" id="contact-h" data-reveal><svg class="ast" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5l2.1 8.4 8.4 2.1-8.4 2.1L12 22.5l-2.1-8.4L1.5 12l8.4-2.1z"/></svg><span class="sec__n">07</span>CONTACT ME</h2>
+        <div class="folders" data-reveal>
+          <p class="folders__t" aria-hidden="true">say hi</p>
+          <div class="folders__list">
+          <details class="fold fold--blue">
+            <summary><span class="fold__l">LinkedIn</span><span class="fold__b">Work, research and collaboration</span><i class="fold__x" aria-hidden="true"></i></summary>
+            <div class="fold__body"><p>Say hello, or follow along with what I’m studying and building.</p><a class="fold__a" href="https://www.linkedin.com/in/manasakoratagere/" target="_blank" rel="noopener">Open LinkedIn <span aria-hidden="true">↗</span></a></div>
+          </details>
+          <details class="fold fold--pink">
+            <summary><span class="fold__l">Email</span><span class="fold__b">The fastest way to reach me</span><i class="fold__x" aria-hidden="true"></i></summary>
+            <div class="fold__body"><p>Questions, projects, ideas: send them over. I’d love to hear what you’re working on.</p><a class="fold__a" href="mailto:manasamkoratagere@gmail.com">Write an email <span aria-hidden="true">↗</span></a></div>
+          </details>
+          <details class="fold fold--blush">
+            <summary><span class="fold__l">Resume</span><span class="fold__b">One page, always current</span><i class="fold__x" aria-hidden="true"></i></summary>
+            <div class="fold__body"><p>The short version of my education, experience and skills.</p><a class="fold__a" href="resume.pdf">Open my resume <span aria-hidden="true">↗</span></a></div>
+          </details>
+          <details class="fold fold--lav">
+            <summary><span class="fold__l">GitHub</span><span class="fold__b">Code and experiments</span><i class="fold__x" aria-hidden="true"></i></summary>
+            <div class="fold__body"><p>The code behind my websites, games and small experiments.</p><a class="fold__a" href="https://github.com/manasamkoratagere-bit" target="_blank" rel="noopener">Open GitHub <span aria-hidden="true">↗</span></a></div>
+          </details>
+          <details class="fold fold--white">
+            <summary><span class="fold__l">Instagram</span><span class="fold__b">Drawings and fun projects</span><i class="fold__x" aria-hidden="true"></i></summary>
+            <div class="fold__body"><p>Where my illustrations and playful side projects live.</p><a class="fold__a" href="https://www.instagram.com/manasacanonlydraw/" target="_blank" rel="noopener">Open Instagram <span aria-hidden="true">↗</span></a></div>
+          </details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bar bar--page" aria-label="Find me elsewhere">
+      <div class="bar__in">
+        <a class="ico ico--li" href="https://www.linkedin.com/in/manasakoratagere/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 11v6M8 7.6v.1M12 17v-6m0 2.2a2.7 2.7 0 0 1 5.4 0V17"/></svg>
+        </a>
+        <a class="ico ico--gh" href="https://github.com/manasamkoratagere-bit" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+        </a>
+        <a class="ico ico--em" href="mailto:manasamkoratagere@gmail.com" aria-label="Email" title="Email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.8 7 8.2 6.2L20.2 7"/></svg>
+        </a>
+        <a class="ico ico--cv" href="resume.pdf" target="_blank" rel="noopener" aria-label="Resume (PDF)" title="Resume">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8.5L19 7.5V20a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1Z"/><path d="M14 3v5h5M8.5 12.5h7M8.5 15.5h7M8.5 18.2h4"/></svg>
+        </a>
+      </div>
+    </footer>
+  </div>
+  <script src="about.js"></script>
+</body>
+</html>

@@ -1,7 +1,7 @@
 (() => {
   const stage = document.getElementById("stage");
   if (!stage) return;
-  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const reduce = (matchMedia("(prefers-reduced-motion: reduce)").matches || document.documentElement.classList.contains("a11y-reduce"));
 
   // click / tap any "Portfolio" to watch the animation again
   function replay() {
@@ -24,53 +24,52 @@
       nudgeEarrings();
     });
     el.addEventListener("animationend", () => el.classList.remove("is-nudged"));
+    // clicking an earring swings it, then opens About me
+    el.addEventListener("click", () => { nudgeEarrings(); setTimeout(() => { location.href = "about.html"; }, reduce ? 0 : 450); });
   });
 
   // a little swing once the polaroid has landed
-  if (!reduce) setTimeout(nudgeEarrings, 2600);
+  let swingTimer;
+  const startHome = () => { clearTimeout(swingTimer); if (!reduce) swingTimer = setTimeout(nudgeEarrings, 2600); };
 
-  // ---- click the crest: open the 3DS, power on, zoom into the screen, land on the Work page ----
-  const crest = document.querySelector(".nav__home");
-  if (crest) {
-    crest.setAttribute("aria-label", "Enter portfolio");
-    crest.addEventListener("click", (e) => {
-      e.preventDefault();
-      if (reduce) return;
-      playDS();
-    });
+  // ---- intro: the 3DS powers on, slides left, says hello, then the homepage plays ----
+  // It runs on the first visit of a session, and again whenever the crest is clicked.
+  const intro = document.getElementById("intro");
+  const html = document.documentElement;
+  let timers = [], running = false;
+  const at = (ms, fn) => timers.push(setTimeout(fn, ms));
+
+  function endIntro() {
+    if (!running) return;
+    running = false; timers.forEach(clearTimeout); timers = [];
+    try { sessionStorage.setItem("introSeen", "1"); } catch (e) {}
+    intro.classList.add("is-leaving");
+    html.classList.remove("intro-on");          // the homepage animation is released here
+    replay(); startHome();
+    setTimeout(() => { intro.classList.remove("is-active", "is-leaving", "is-in", "is-on", "is-crest", "is-split"); }, 750);
   }
-  let dsBusy = false;
-  function playDS() {
-    if (dsBusy) return; dsBusy = true;
-    const go = () => { try { sessionStorage.setItem("ds", "1"); } catch (e) {} location.href = "index.html"; };
-    const ds = document.createElement("div");
-    ds.className = "ds"; ds.setAttribute("role", "presentation");
-    ds.innerHTML = '<div class="ds__stage">' +
-      '<div class="ds__base"><img class="ds__img" src="assets/ds.png" alt=""><img class="ds__img ds__off" src="assets/ds-off.png" alt=""><img class="ds__crest ds__crest--bot" src="assets/ds-crest.png" alt=""></div>' +
-      '<div class="ds__lid"><img class="ds__img" src="assets/ds.png" alt=""><img class="ds__img ds__off" src="assets/ds-off.png" alt=""><img class="ds__crest" src="assets/ds-crest.png" alt=""></div>' +
-      '</div><span class="ds__skip">click to skip</span>';
-    document.body.appendChild(ds);
-    const st = ds.querySelector(".ds__stage");
-    const timers = [];
-    const at = (ms, fn) => timers.push(setTimeout(fn, ms));
-    ds.addEventListener("click", () => { timers.forEach(clearTimeout); go(); });
-    addEventListener("keydown", (e) => { if (e.key === "Escape") { timers.forEach(clearTimeout); go(); } }, { once: true });
-    requestAnimationFrame(() => ds.classList.add("is-in"));
-    at(1000, () => ds.classList.add("is-on"));
-    at(1650, () => ds.classList.add("is-crest"));
-    at(3200, () => {
-      const r = st.getBoundingClientRect(), k = r.width / 779;
-      const cx = 440 * k, cy = 204 * k;                       // centre of the top screen inside the stage
-      const sw = 333 * k, sh = 190 * k;                       // its size
-      const s = 1.16 * Math.max((innerWidth + 0.36 * innerHeight) / sw, innerHeight / sh);
-      st.style.transformOrigin = cx + "px " + cy + "px";
-      st.style.setProperty("--tx", (innerWidth / 2 - (r.left + cx)) + "px");
-      st.style.setProperty("--ty", (innerHeight / 2 - (r.top + cy)) + "px");
-      st.style.setProperty("--rot", "-11.4deg");
-      st.style.setProperty("--s", s);
-      ds.classList.add("is-zoom");
-    });
-    at(4550, () => ds.classList.add("is-out"));
-    at(5200, go);
+  function playIntro() {
+    if (!intro || reduce || running) return;
+    running = true;
+    intro.classList.remove("is-in", "is-on", "is-crest", "is-split", "is-leaving");
+    intro.classList.add("is-active"); html.classList.add("intro-on");
+    void intro.offsetWidth;
+    requestAnimationFrame(() => intro.classList.add("is-in"));
+    at(1300, () => intro.classList.add("is-on"));       // screens flicker on
+    at(2000, () => intro.classList.add("is-crest"));    // the drushti gombe fades in on both screens
+    at(3700, () => intro.classList.add("is-split"));    // the 3DS slides left, the greeting appears
+    at(9200, endIntro);
+  }
+  if (intro) {
+    intro.addEventListener("click", endIntro);
+    addEventListener("keydown", (e) => { if (e.key === "Escape") endIntro(); });
+    if (html.classList.contains("intro-on")) playIntro(); else startHome();
+  } else startHome();
+
+  // the crest on the homepage replays the intro
+  const crest = document.querySelector(".nav__home");
+  if (crest && intro) {
+    crest.setAttribute("aria-label", "Play the intro again");
+    crest.addEventListener("click", (e) => { e.preventDefault(); if (!reduce) playIntro(); });
   }
 })();

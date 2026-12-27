@@ -1,0 +1,64 @@
+/* Reading and display settings */
+.a11y-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.a11y-btn { position: fixed; right: clamp(.7rem, 2vw, 1.4rem); bottom: clamp(4.2rem, 7vw, 5.2rem); z-index: 90; width: 3rem; height: 3rem; border-radius: 50%; border: 2px solid #242bd0; background: #fbe6ef; color: #242bd0; font: 700 1rem/1 Helvetica, Arial, sans-serif; cursor: pointer; box-shadow: 0 6px 16px rgba(36,43,208,.25); transition: transform .25s cubic-bezier(.3,1.4,.5,1), background .2s; }
+.a11y-btn:hover, .a11y-btn:focus-visible { background: #f6c6da; transform: scale(1.08) rotate(-6deg); outline: none; }
+.a11y-btn:focus-visible, .a11y-panel button:focus-visible, .a11y-row:has(input:focus-visible) { outline: 3px solid #dc78a2; outline-offset: 2px; }
+.a11y-panel { position: fixed; right: clamp(.7rem, 2vw, 1.4rem); bottom: clamp(7.6rem, 11vw, 8.8rem); z-index: 91; width: min(20rem, calc(100vw - 1.6rem)); max-height: calc(100vh - 10rem); overflow: auto; background: #fff; color: #242bd0; border: 2px solid #242bd0; border-radius: 1.4rem; padding: 1rem; box-shadow: 0 16px 40px rgba(36,43,208,.28); font-family: Helvetica, Arial, sans-serif; }
+.a11y-panel[hidden] { display: none; }
+.a11y-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: .6rem; }
+.a11y-head p { margin: 0; font: 400 .68rem/1 "Space Mono", ui-monospace, monospace; letter-spacing: .14em; color: #d9588f; }
+.a11y-x { border: 0; background: #fbe6ef; color: #242bd0; width: 1.8rem; height: 1.8rem; border-radius: 50%; font-size: 1.2rem; line-height: 1; cursor: pointer; }
+.a11y-row { display: flex; align-items: center; justify-content: space-between; gap: .8rem; padding: .7rem .8rem; margin-top: .4rem; border-radius: .9rem; background: #e9e9fb; font-size: .92rem; line-height: 1.25; cursor: pointer; }
+.a11y-row:nth-of-type(even) { background: #fbe6ef; }
+.a11y-row input { position: absolute; opacity: 0; pointer-events: none; }
+.a11y-sw { flex: none; position: relative; width: 2.6rem; height: 1.5rem; border-radius: 999px; background: #fff; border: 2px solid #242bd0; transition: background .2s; }
+.a11y-sw::after { content: ""; position: absolute; left: 2px; top: 50%; translate: 0 -50%; width: 1rem; height: 1rem; border-radius: 50%; background: #242bd0; transition: left .2s, background .2s; }
+.a11y-row input:checked + .a11y-sw { background: #242bd0; }
+.a11y-row input:checked + .a11y-sw::after { left: calc(100% - 1rem - 2px); background: #fff; }
+.a11y-seg { display: inline-flex; background: #fff; border: 2px solid #242bd0; border-radius: 999px; overflow: hidden; }
+.a11y-seg button { border: 0; background: transparent; color: #242bd0; padding: .3rem .6rem; cursor: pointer; font-weight: 700; font-family: inherit; }
+.a11y-seg button:nth-child(1) { font-size: .8rem; } .a11y-seg button:nth-child(2) { font-size: .95rem; } .a11y-seg button:nth-child(3) { font-size: 1.12rem; } .a11y-seg button:nth-child(4) { font-size: 1.3rem; }
+.a11y-seg button[aria-pressed="true"] { background: #242bd0; color: #fff; }
+.a11y-reset { margin-top: .7rem; width: 100%; border: 2px solid #242bd0; background: transparent; color: #242bd0; border-radius: 999px; padding: .6rem; font: 400 .72rem "Space Mono", ui-monospace, monospace; letter-spacing: .1em; text-transform: uppercase; cursor: pointer; }
+.a11y-reset:hover { background: #fbe6ef; }
+
+/* dark mode: invert the whole page, then put pictures and brand blocks back */
+html.a11y-dark { filter: invert(1) hue-rotate(180deg); background: #eceef6; }
+html.a11y-dark :is(img, video, iframe, canvas, picture, .keep-colors, .sy-brand, .sky, .orbit__me, .polaroid__photo) { filter: invert(1) hue-rotate(180deg); }
+html.a11y-dark .sy-brand img, html.a11y-dark .sky img { filter: none; }
+
+/* larger text */
+html.a11y-t1 body { zoom: 1.12; }
+html.a11y-t2 body { zoom: 1.28; }
+html.a11y-t3 body { zoom: 1.45; }
+@supports not (zoom: 1) { html.a11y-t1 { font-size: 112%; } html.a11y-t2 { font-size: 128%; } html.a11y-t3 { font-size: 145%; } }
+
+/* dyslexia-friendly font (replaces the script and mono fonts too) */
+@font-face { font-family: "OpenDyslexic"; font-weight: 400; font-display: swap; src: url("assets/fonts/opendyslexic-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "OpenDyslexic"; font-weight: 700; font-display: swap; src: url("assets/fonts/opendyslexic-latin-700-normal.woff2") format("woff2"); }
+html.a11y-dys :is(body, button, input, p, a, li, dt, dd, h1, h2, h3, h4, span, em, b, i, small, figcaption, label, text, td, th, summary, div) { font-family: "OpenDyslexic", "Comic Sans MS", Verdana, sans-serif !important; letter-spacing: .02em; }
+html.a11y-dys .hello, html.a11y-dys .hero__title { letter-spacing: 0; }
+
+/* extra spacing */
+html.a11y-space :is(p, li, dd, dt, figcaption, label, summary, .prose, .takeaways, .row__sub) { line-height: 1.75 !important; letter-spacing: .05em !important; word-spacing: .14em !important; }
+html.a11y-space :is(p, li, dd) { max-width: 70ch; }
+
+/* links */
+html.a11y-links a { text-decoration: underline !important; text-underline-offset: .2em; text-decoration-thickness: 2px; }
+
+/* calm mode */
+html.a11y-reduce *, html.a11y-reduce *::before, html.a11y-reduce *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; transition-delay: 0s !important; scroll-behavior: auto !important; }
+html.a11y-reduce .intro { display: none !important; }
+html.a11y-reduce [data-reveal] { opacity: 1 !important; transform: none !important; }
+html.a11y-dark .nav:not(.stage > .nav) { background-color: #eceef6; }
+
+/* keep the settings button and panel the same size when text is enlarged */
+html.a11y-t1 :is(.a11y-btn, .a11y-panel) { zoom: .893; }
+html.a11y-t2 :is(.a11y-btn, .a11y-panel) { zoom: .78; }
+html.a11y-t3 :is(.a11y-btn, .a11y-panel) { zoom: .69; }
+.a11y-seg { flex: none; }
+.a11y-row--size span { max-width: 6.5rem; }
+html.a11y-dark body { background-color: #eceef6; }
+/* the polaroid stays a cream polaroid */
+html.a11y-dark a.polaroid { filter: invert(1) hue-rotate(180deg); }
+html.a11y-dark a.polaroid img { filter: none; }

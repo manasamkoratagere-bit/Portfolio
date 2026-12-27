@@ -8,6 +8,8 @@
   <script>document.documentElement.classList.add("js")</script>
   <script>try{if(sessionStorage.getItem("ds")){sessionStorage.removeItem("ds");document.documentElement.classList.add("from-ds")}}catch(e){}</script>
   <link rel="stylesheet" href="work.css">
+  <link rel="stylesheet" href="a11y.css">
+  <script src="a11y.js"></script>
 </head>
 <body>
   <div class="page">
@@ -15,7 +17,7 @@
       <nav class="nav" aria-label="Main">
         <a class="nav__home" href="index.html" aria-label="Home"><img src="assets/crest.png" alt=""></a>
         <a class="nav__work" href="work.html" aria-current="page">WORK</a>
-        <span class="nav__about is-locked" aria-disabled="true" title="Coming soon">ABOUT ME<svg class="nav__lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></svg></span>
+        <a class="nav__about" href="about.html">ABOUT ME</a>
       </nav>
       <h1 class="hero__title">SELECTED<br>WORKS</h1>
       <p class="hero__sub">BRIDGING <b>VISION</b> INTO <b>EXPERIENCE</b></p>
@@ -27,7 +29,13 @@
         <button class="pill" type="button" data-filter="visual" aria-pressed="false">VISUAL COMMUNICATION</button>
         <button class="pill" type="button" data-filter="play" aria-pressed="false">PLAY</button>
       </nav>
-      <p class="status" id="status" aria-live="polite">SHOWING 6 SELECTED PROJECTS</p>
+      <div class="statusbar">
+        <p class="status" id="status" aria-live="polite">SHOWING 6 SELECTED PROJECTS</p>
+        <div class="viewtog" id="viewtog" role="group" aria-label="View as">
+          <button type="button" data-view="list" aria-pressed="true"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>LIST</button>
+          <button type="button" data-view="cards" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="3" y="3" width="6" height="6" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.6"/><rect x="11" y="3" width="6" height="6" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.6"/><rect x="3" y="11" width="6" height="6" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.6"/><rect x="11" y="11" width="6" height="6" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>CARDS</button>
+        </div>
+      </div>
     </header>
 
     <main class="work">
@@ -84,11 +92,11 @@
           <div class="row__thumb"><img src="assets/work/all-my-links.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="row__arrow" aria-hidden="true">↗</span></div>
         </a>
       </article>
-      <article class="row is-locked" data-reveal>
-        <div class="row__link" aria-disabled="true" aria-label="Sarayu: locked, still in progress">
+      <article class="row" data-reveal>
+        <a class="row__link" href="projects/sarayu.html">
           <div class="row__text"><p class="row__label">WEBSITE DESIGN</p><h3 class="row__title">SARAYU</h3><p class="row__sub">an architectural firm’s website</p></div>
-          <div class="row__thumb"><span class="lockwrap"><svg class="lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/><circle cx="12" cy="15.5" r="1" fill="currentColor"/></svg><span class="lockwrap__txt">IN PROGRESS</span></span></div>
-        </div>
+          <div class="row__thumb"><img src="assets/work/sarayu.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="row__arrow" aria-hidden="true">↗</span></div>
+        </a>
       </article>
 
       <article class="row is-locked" data-reveal>
@@ -145,11 +153,11 @@
       </article>
     
 
-      <article class="row is-locked" data-reveal>
-        <div class="row__link" aria-disabled="true" aria-label="The impact of religious architecture in gaming: locked, still in progress">
+      <article class="row" data-reveal>
+        <a class="row__link" href="projects/research-paper.html">
           <div class="row__text"><p class="row__label">RESEARCH PAPER</p><h3 class="row__title">THE IMPACT OF RELIGIOUS ARCHITECTURE IN THE FANTASY OF GAMING</h3><p class="row__sub">exploring The Legend of Zelda: Breath of the Wild</p></div>
-          <div class="row__thumb"><span class="lockwrap"><svg class="lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/><circle cx="12" cy="15.5" r="1" fill="currentColor"/></svg><span class="lockwrap__txt">IN PROGRESS</span></span></div>
-        </div>
+          <div class="row__thumb"><img src="assets/work/research-paper.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="row__arrow" aria-hidden="true">↗</span></div>
+        </a>
       </article>
     </section>
 
@@ -171,6 +179,12 @@
         <a class="row__link" href="projects/kids-team.html">
           <div class="row__text"><p class="row__label">DESIGN RESEARCH</p><h3 class="row__title">KIDS TEAM</h3><p class="row__sub">co-designing with children at the University of Maryland</p></div>
           <div class="row__thumb"><img src="assets/work/kids-team.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="row__arrow" aria-hidden="true">↗</span></div>
+        </a>
+      </article>
+      <article class="row row--also" data-reveal>
+        <a class="row__link" href="projects/sarayu.html">
+          <div class="row__text"><p class="row__label">WEBSITE DESIGN</p><h3 class="row__title">SARAYU</h3><p class="row__sub">an architectural firm’s website</p></div>
+          <div class="row__thumb"><img src="assets/work/sarayu.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="row__arrow" aria-hidden="true">↗</span></div>
         </a>
       </article>
       <article class="row row--also" data-reveal>
@@ -220,6 +234,7 @@
         </div>
       </article>
     </section>
+    <div class="cards" id="cards" hidden aria-label="Projects as cards"></div>
     </main>
 
     <footer class="bar bar--page" aria-label="Find me elsewhere">

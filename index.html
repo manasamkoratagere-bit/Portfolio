@@ -5,18 +5,35 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Manasa Koratagere — Portfolio 2026</title>
   <meta name="description" content="Manasa Koratagere: UX, product and visual design portfolio.">
-  <script>try{if(sessionStorage.getItem("ds")){sessionStorage.removeItem("ds");document.documentElement.classList.add("from-ds")}}catch(e){}</script>
+  <script>try{if(!sessionStorage.getItem("introSeen")&&!matchMedia("(prefers-reduced-motion: reduce)").matches){document.documentElement.classList.add("intro-on");setTimeout(function(){document.documentElement.classList.remove("intro-on")},20000)}}catch(e){}</script>
   <link rel="preload" href="assets/fonts/kapakana-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/ds-blue-off.png" as="image">
   <link rel="stylesheet" href="home.css">
+  <link rel="stylesheet" href="a11y.css">
+  <script src="a11y.js"></script>
 </head>
 <body>
+  <div class="intro" id="intro" role="dialog" aria-label="Intro">
+    <div class="intro__ds" aria-hidden="true">
+      <img class="intro__img" src="assets/ds-blue.png" alt="">
+      <img class="intro__img intro__off" src="assets/ds-blue-off.png" alt="">
+      <img class="intro__crest" src="assets/ds-crest.png" alt="">
+      <img class="intro__crest intro__crest--bot" src="assets/ds-crest.png" alt="">
+    </div>
+    <div class="intro__text">
+      <p class="intro__hey"><span class="wd" style="--i:0">Hey!</span></p>
+      <p class="intro__name"><span class="wd" style="--i:1">I’m</span> <span class="wd wd--key" style="--i:2">Manasa!</span></p>
+      <p class="intro__line"><span class="wd" style="--i:3">I</span> <span class="wd" style="--i:4">architect</span> <span class="wd wd--key" style="--i:5">experiences</span> <span class="wd" style="--i:6">and</span> <span class="wd wd--key" style="--i:7">interactions</span> <span class="wd" style="--i:8">for</span> <span class="wd wd--key" style="--i:9">people</span> <span class="wd" style="--i:10">through</span> <span class="wd wd--key" style="--i:11">products</span> <span class="wd" style="--i:12">and</span> <span class="wd wd--key" style="--i:13">systems!</span></p>
+    </div>
+    <button class="intro__skip" type="button">SKIP →</button>
+  </div>
   <div class="page">
     <main class="stage" id="stage">
 
       <nav class="nav" aria-label="Main">
         <a class="nav__work" href="work.html">WORK</a>
         <a class="nav__home" href="index.html" aria-label="Home"><img src="assets/crest.png" alt=""></a>
-        <span class="nav__about is-locked" aria-disabled="true" title="Coming soon">ABOUT ME<svg class="nav__lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></svg></span>
+        <a class="nav__about" href="about.html">ABOUT ME</a>
       </nav>
 
       <!-- three "Portfolio"s: the outer two slide out from the middle one (click any of them to replay) -->
@@ -31,10 +48,10 @@
       <span class="yr yr--b" aria-hidden="true">26</span>
 
       <figure class="card">
-        <div class="polaroid">
+        <a class="polaroid" href="about.html" title="About me">
           <img class="polaroid__photo" src="assets/photo.jpg" alt="Manasa smiling at the camera on a city street at night">
           <img class="polaroid__cap" src="assets/quote-left.png" alt="Three things cannot be long hidden: the sun, the moon and the truth.">
-        </div>
+        </a>
         <img class="ear ear--back nudge" src="assets/earrings.png" alt="">
         <img class="ear ear--front nudge" src="assets/earrings.png" alt="">
       </figure>

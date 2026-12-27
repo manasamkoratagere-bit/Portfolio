@@ -1,0 +1,58 @@
+/* shared soft blue + pink layer for every project page (loads after project.css) */
+:root { --soft: #fbe6ef; --soft2: #f6c6da; --lav: #e9e9fb; --lav2: #dcdcf8; }
+
+/* header facts become soft cards */
+.meta { gap: .9rem; color: var(--blue); }
+.meta > div { background: var(--lav); border-radius: 1.3rem; padding: clamp(1rem, 2.4vw, 1.6rem); }
+.meta > div:nth-child(even) { background: var(--soft); }
+.meta > div:nth-child(3n) { background: var(--soft2); }
+.meta dt { display: inline-block; background: #fff; color: var(--pink-text); border-radius: 999px; padding: .35rem .7rem; letter-spacing: .12em; margin-bottom: .9rem; }
+.meta dd { color: var(--blue); }
+.meta__role { text-align: left; }
+.meta__role dd { margin-left: 0; }
+.meta--four { border-bottom: 0; padding-bottom: 0; }
+@media (max-width: 640px) { .meta { grid-template-columns: 1fr; } }
+
+/* links read as little pink pills, like the nav */
+.textlink { display: inline-block; background: var(--soft); color: var(--blue); padding: .65rem 1rem; border-radius: 999px; letter-spacing: .1em; transition: background .25s, transform .25s; }
+.textlink:hover, .textlink:focus-visible { background: var(--soft2); color: var(--blue); transform: translateY(-2px) rotate(-1deg); }
+.embed__actions .textlink, .embed figcaption .textlink { margin-top: .2rem; }
+
+/* images and embeds: soft corners */
+.photo img, .duo img, .pg-stack img, .pg-shot img, .pg-crop, .car__slide img, .embed iframe, .split__mask ~ img { border-radius: 1.1rem; }
+.pg-over { border-radius: 1.1rem; }
+.pg-stack img:first-child { border-radius: 1.1rem 1.1rem 0 0; }
+
+/* alternate blue and pink on the blue tiles */
+.pg-tiles li:nth-child(even), .sched li:nth-child(even), .node:nth-of-type(even) { background: var(--pink); }
+.pg-ask { background: var(--blue); }
+
+/* stats: keep the lines, add a tint row */
+.stats > div:nth-child(1) { background: var(--lav); }
+.stats > div:nth-child(2) { background: var(--soft); }
+.stats > div:nth-child(3) { background: var(--soft2); }
+
+/* score bars in a card */
+.pg-bars { background: var(--lav); border-radius: 1.4rem; padding: clamp(1rem, 3vw, 2rem); }
+.pg-bars__t { background: #fff; }
+.pg-bars__v em { color: var(--pink-text); }
+
+/* participants and tasks as two panels */
+.pg-lin { border-top: 0; padding-top: 0; }
+.pg-lin > * { background: var(--soft); border-radius: 1.4rem; padding: clamp(1rem, 3vw, 1.8rem); }
+.pg-lin > *:nth-child(2) { background: var(--lav); }
+.pg-people li b { color: var(--pink-text); }
+
+/* numbered findings as cards */
+.pg-pyr li { border-top: 0; background: var(--lav); border-radius: 1.4rem; padding: clamp(1rem, 3vw, 1.8rem); }
+.pg-pyr li:nth-child(even) { background: var(--soft); }
+.pg-pyr__n { display: grid; place-content: center; width: clamp(2.4rem, 6vw, 3.6rem); height: clamp(2.4rem, 6vw, 3.6rem); border-radius: 50%; background: var(--blue); color: #fff; font-size: clamp(.9rem, 2vw, 1.3rem); font-weight: 700; }
+.pg-pyr li { grid-template-columns: clamp(3rem, 7.5vw, 4.6rem) 1fr; }
+.pg-pyr__rec { background: #fff; border-radius: .8rem; padding: .6rem .8rem; }
+
+/* takeaways as three cards */
+.takeaways { display: grid; gap: .8rem; max-width: none; }
+.takeaways p { margin: 0; background: var(--lav); border-radius: 1.3rem; padding: clamp(1rem, 2.6vw, 1.6rem); }
+.takeaways p:nth-child(even) { background: var(--soft); }
+.takeaways p:nth-child(3n) { background: var(--soft2); }
+.takeaways b { color: var(--blue); }
