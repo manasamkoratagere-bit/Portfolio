@@ -26,7 +26,7 @@
   try { view = localStorage.getItem("workView") === "cards" ? "cards" : "list"; } catch (e) {}
   const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   function renderCards() {
-    const isSel = curFilter === "selected", on = view === "cards" && !isSel;
+    const isSel = curFilter === "selected" || curFilter === "art", on = view === "cards" && !isSel;
     tog.hidden = isSel;
     tog.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.view === view)));
     document.body.classList.toggle("view-cards", on);
@@ -63,11 +63,11 @@
     pills.forEach((p) => p.setAttribute("aria-pressed", String(p.dataset.filter === filter)));
     document.body.classList.toggle("is-filtered", filter !== "all" && !isSel);   // projects can sit in several genres; "all" lists each once
     sections.forEach((s) => {
-      const n = s.querySelectorAll(filter === "all" ? ".row:not(.row--also)" : ".row").length;
-      s.querySelector(".cat__count").textContent = String(n).padStart(2, "0");
+      const n = s.id === "art" ? s.querySelectorAll(".art__item").length : s.querySelectorAll(filter === "all" ? ".row:not(.row--also)" : ".row").length;
+      const cc = s.querySelector(".cat__count"); if (cc) cc.textContent = String(n).padStart(2, "0");
     });
     const shown = [...document.querySelectorAll(".cat:not([hidden]) .row")].filter((r) => filter !== "all" || !r.classList.contains("row--also"));
-    status.textContent = isSel
+    status.textContent = filter === "art" ? "SHOWING ART" : isSel
       ? `SHOWING ${selEl.querySelectorAll(".sel__card").length} SELECTED PROJECTS · ${total} IN ALL`
       : filter === "all"
       ? `SHOWING ALL ${total} PROJECTS`

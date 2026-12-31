@@ -28,6 +28,7 @@
         <button class="pill" type="button" data-filter="research" aria-pressed="false">RESEARCH</button>
         <button class="pill" type="button" data-filter="visual" aria-pressed="false">VISUAL COMMUNICATION</button>
         <button class="pill" type="button" data-filter="play" aria-pressed="false">PLAY</button>
+        <button class="pill" type="button" data-filter="art" aria-pressed="false">ART</button>
       </nav>
       <div class="statusbar">
         <p class="status" id="status" aria-live="polite">SHOWING 6 SELECTED PROJECTS</p>
@@ -235,6 +236,24 @@
       </article>
     </section>
     <div class="cards" id="cards" hidden aria-label="Projects as cards"></div>
+    <section class="cat art" id="art" aria-labelledby="art-h">
+      <header class="cat__head"><h2 id="art-h">ART</h2></header>
+      <p class="art__sub">drawings and paintings, digital and traditional. tap any piece to look closer.</p>
+      <div class="sk" id="sk" hidden></div>
+      <ul class="art__grid">
+        <li class="art__item"><button class="art__tile" type="button" data-w="1273" data-h="1800" data-full="assets/art/krishna.jpg" aria-label="Open artwork 1 of 11: Krishna, a digital portrait in a cream and maroon border, with a peacock feather and a gold lace crown"><img src="assets/art/krishna-t.jpg" alt="Krishna, a digital portrait in a cream and maroon border, with a peacock feather and a gold lace crown" loading="lazy" decoding="async"><span class="art__plus" aria-hidden="true">+</span></button></li>
+        <li class="art__item"><button class="art__tile" type="button" data-w="1273" data-h="1800" data-full="assets/art/dwaraka.jpg" aria-label="Open artwork 2 of 11: Dwaraka, Schemes of War: a digital painting of a shadowed figure in a golden crown and green shawl, holding a sword"><img src="assets/art/dwaraka-t.jpg" alt="Dwaraka, Schemes of War: a digital painting of a shadowed figure in a golden crown and green shawl, holding a sword" loading="lazy" decoding="async"><span class="art__plus" aria-hidden="true">+</span></button></li>
+        <li class="art__item"><button class="art__tile" type="button" data-w="1273" data-h="1800" data-full="assets/art/untitled.jpg" aria-label="Open artwork 3 of 11: Untitled digital painting in violet, pink and gold washes of a figure with a staff over water"><img src="assets/art/untitled-t.jpg" alt="Untitled digital painting in violet, pink and gold washes of a figure with a staff over water" loading="lazy" decoding="async"><span class="art__plus" aria-hidden="true">+</span></button></li>
+        <li class="art__item"><button class="art__tile" type="button" data-w="744" data-h="540" data-full="assets/art/hero-colourways.jpg" aria-label="Open artwork 4 of 11: The Hero Stands Fragile in two colourways: violet and blue beside terracotta and rose"><img src="assets/art/hero-colourways-t.jpg" alt="The Hero Stands Fragile in two colourways: violet and blue beside terracotta and rose" loading="lazy" decoding="async"><span class="art__plus" aria-hidden="true">+</span></button></li>
+        <li class="art__item"><button class="art__tile" type="button" data-w="1077" data-h="1800" data-full="assets/art/lotus-meditation.jpg" aria-label="Open artwork 5 of 11: Watercolour of a long-haired figure meditating in a yellow cloth among pink lotuses"><img src="assets/art/lotus-meditation-t.jpg" alt="Watercolour of a long-haired figure meditating in a yellow cloth among pink lotuses" loading="lazy" decoding="async"><span class="art__plus" aria-hidden="true">+</span></button></li>
+        <li class="art__item"><button class="art__tile" type="button" data-w="1241" data-h="1800" data-full="assets/art/hero-stands-fragile.jpg" aria-label="Open artwork 6 of 11: The Hero Stands Fragile: a luminous standing figure with a staff in violet and plum"><img src="assets/art/hero-stands-fragile-t.jpg" alt="The Hero Stands Fragile: a luminous standing figure with a staff in violet and plum" loading="lazy" decoding="async"><span class="art__plus" aria-hidden="true">+</span></button></li>
+        <li class="art__item"><button class="art__tile" type="button" data-w="1361" data-h="1800" data-full="assets/art/shrinathji.jpg" aria-label="Open artwork 7 of 11: Painting of Shrinathji dancing in a green and maroon skirt, framed by pink lotuses on blue"><img src="assets/art/shrinathji-t.jpg" alt="Painting of Shrinathji dancing in a green and maroon skirt, framed by pink lotuses on blue" loading="lazy" decoding="async"><span class="art__plus" aria-hidden="true">+</span></button></li>
+        <li class="art__item"><button class="art__tile" type="button" data-w="1196" data-h="1800" data-full="assets/art/nataraja.jpg" aria-label="Open artwork 8 of 11: Watercolour of a blue dancing Shiva with a trident against a starry night, skeletons and jasmine on red clouds"><img src="assets/art/nataraja-t.jpg" alt="Watercolour of a blue dancing Shiva with a trident against a starry night, skeletons and jasmine on red clouds" loading="lazy" decoding="async"><span class="art__plus" aria-hidden="true">+</span></button></li>
+        <li class="art__item"><button class="art__tile" type="button" data-w="825" data-h="1258" data-full="assets/art/rama.jpg" aria-label="Open artwork 9 of 11: Watercolour of a green Rama with a bow and arrow in an orange arch, with lotuses and clouds"><img src="assets/art/rama-t.jpg" alt="Watercolour of a green Rama with a bow and arrow in an orange arch, with lotuses and clouds" loading="lazy" decoding="async"><span class="art__plus" aria-hidden="true">+</span></button></li>
+        <li class="art__item"><button class="art__tile" type="button" data-w="1000" data-h="1140" data-full="assets/art/girl-pencil.jpg" aria-label="Open artwork 10 of 11: Pencil portrait of a young girl with flowers in her hair"><img src="assets/art/girl-pencil-t.jpg" alt="Pencil portrait of a young girl with flowers in her hair" loading="lazy" decoding="async"><span class="art__plus" aria-hidden="true">+</span></button></li>
+        <li class="art__item"><button class="art__tile" type="button" data-w="1350" data-h="1800" data-full="assets/art/girl-butterflies.jpg" aria-label="Open artwork 11 of 11: Watercolour and pencil portrait of a girl in a butterfly t-shirt against green washes"><img src="assets/art/girl-butterflies-t.jpg" alt="Watercolour and pencil portrait of a girl in a butterfly t-shirt against green washes" loading="lazy" decoding="async"><span class="art__plus" aria-hidden="true">+</span></button></li>
+      </ul>
+    </section>
     </main>
 
     <footer class="bar bar--page" aria-label="Find me elsewhere">
@@ -254,6 +273,13 @@
       </div>
     </footer>
   </div>
+  <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Artwork viewer" hidden>
+    <button class="lb__x" type="button" aria-label="Close">×</button>
+    <button class="lb__nav lb__prev" type="button" aria-label="Previous artwork">←</button>
+    <figure class="lb__fig"><img class="lb__img" alt=""><figcaption class="lb__cap"><span class="lb__n"></span></figcaption></figure>
+    <button class="lb__nav lb__next" type="button" aria-label="Next artwork">→</button>
+  </div>
   <script src="work.js"></script>
+  <script src="art.js"></script>
 </body>
 </html>
